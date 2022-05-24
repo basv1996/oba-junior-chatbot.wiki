@@ -1,2 +1,2 @@
-* [Defbiering]()
+* [Debriefing]()
 * [Week 1]()
