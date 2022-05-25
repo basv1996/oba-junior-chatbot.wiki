@@ -7,6 +7,9 @@ Kinderchatbots worden aangeboden bij video games. Zo heb je bijvoorbeeld bij clu
 #### Sintbot
 ![Sintbot](https://user-images.githubusercontent.com/66092262/169843108-9aab9aef-dfd2-4519-8039-74721b01416d.png)
 
+De sintbot is leuk voor kinderen om te kunnen chatten met sinterklaas. Hier kunnen wel verbeteringen aan worden gemaakt door et design op te leuken met meer plaatjes.
+
+
 
 ### Wat betekent het om kind-centraal te ontwerpen?
 
@@ -22,6 +25,24 @@ Kind-centraal ontwerpen betekend dat je de belangen van het kind meeneemt in het
 8. Voorkom te allen tijde economische exploitatie van kinderen
 9. Voorkom te allen tijde voor kinderen schadelijk ontwerp
 10. Ontwikkel richtlijnen voor de branche gericht op de bescherming van belangen en rechten van kinderen
+
+## 5 principes voor een betere UX voor kinderen
+![Betere UX voor kinderen](https://user-images.githubusercontent.com/66092262/169810251-27d2b55f-5de6-4b0d-abb7-e71687b853fe.jpg)
+
+### 1. Design voor je target leeftijds-groep
+Kinderen ontwikkelen zich heel snel en dus zullen de skills en benodigdheden van kinderen van 4 jaar anders zijn dan kinderen van 10 jaar. Daarom is het beter om kinderen in verschillende sub doelgroepen te verdelen.
+
+### 2. Denk goed na over je kleurenpallete en lettertype 
+Kleuren zijn bij het ontwerpen voor kinderen veel belangrijker dan voor volwassenen. Kies kindvriendelijke fonts zoals Sassoon Primary, Gill Sans Infant Std., of Futura. Voor jonge kinderen kun je het beste een 14 punts font size gebruiken en voor oudere kinderen kun je een 12 punts font size gebruiken. Wees ook niet bang om meer kleuren te gebruiken dan dat je normaal voor volwassenen gebruikt.
+
+### 3. Geef een vriendelijke digitale helper
+Een vriendelijke digitale helper is een goed idee voor kinderen. Door een cool en schattig karakter toe te voegen, worden de kinderen op een speelse wijze geholpen in de applicatie. Dit maakt de ervaring fijner en meer interactief.
+
+### 4. Biedt constante feedback en beloningen aan
+Kinder kunnen heel snel hun focus kwijt raken als ze bezig zijn. Laat daarom zien hoe ver het kind in het process is en geef het kind een bewijs dat hij/zij een opdracht heeft behaald. UX elementen moeten constant feedback geven aan kinderen.
+
+### 5. Maak het zo instinctief mogelijk
+Kinderen van deze tijd groeien op met bijna altijd gadgets in hun handen en we zouden ze bijna "digital natives" kunnen noemen. Maar toch baseren kinderen hun kennis op eerdere online ervaringen. Het is dus handig om algemene en bekende design patterns te gebruiken in plaats van nieuwe user interfaces te creëren voor kinderen. Houdt er ook rekening mee dat de jongste gebruikers misschien nog niet eens kunnen lezen. Zorg er dus voor dat het nog steeds makkelijk te gebruiken is voor deze groep.
 
 # Dinsdag
 Deze ochtend zijn wij met het project team naar de ObA toegeweest voor een kick-off met de opdrachtgevers, Leonore en Fatma. Hier kregen wij een presentatie over het project, hoe zij het voor ogen hadden, wat wij belangrijk vonden en hoe het project tot stand zou komen.
