@@ -4,6 +4,9 @@
 ### Welke kinderchatbots bestaan er al? Hoe pakken zij deze ontwerpogave aan.
 Kinderchatbots worden aangeboden bij video games. Zo heb je bijvoorbeeld bij club penguin, roblox en animal jam een chat systeem ingebouwd. Deze chats zijn simpel maar niet helemaal geoptimaliseerd voor kinderen. Het is een simpel en kaal design.
 
+#### Sintbot
+![Sintbot](https://user-images.githubusercontent.com/66092262/169843108-9aab9aef-dfd2-4519-8039-74721b01416d.png)
+
 
 ### Wat betekent het om kind-centraal te ontwerpen?
 
