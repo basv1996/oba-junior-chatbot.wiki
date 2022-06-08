@@ -135,6 +135,8 @@ Het is geen geheim dat chatbots data verzamelen om een persoonlijke ervaring te 
 Deze ochtend zijn wij met het project team naar de ObA toegeweest voor een kick-off met de opdrachtgevers, Leonore en Fatma. Hier kregen wij een presentatie over het project, hoe zij het voor ogen hadden, wat wij belangrijk vonden en hoe het project tot stand zou komen.
 Hierbij hebben wij afgesproken dat wij een wekelijks contact moment hebben op woensdag ochtend bij de ObA om 10:00.
 
+Wij krijgen volgende week een training van OBI4wan op de ObA locatie oosterdok. Hierbij gaan wij leren hoe de chatbot in elkaar steekt en hoe wij hiermee een leuke ervaring kunnen maken voor kinderen.
+
 ## Informatie over de ObA
 De ObA bestaat 100 jaar en heeft als visie om gelijke kansen aan iedereen te bieden. Zij willen in 2030 dat er geen digitale ongeletterdheid. Hierbij willen ze mensen welkom laten voelen met de digitale wereld.
 
@@ -142,3 +144,46 @@ De ObA bestaat 100 jaar en heeft als visie om gelijke kansen aan iedereen te bie
 Oba-Junior is specifiek gericht op kinderen rond de leeftijd van 6 jaar. Hoe de website nu is id het zo dat de zoekresultaten voor de kinderen overwhelming is. De ObA aan de Oosterdok heeft een beneden verdieping die helemaal is ingericht voor kinderen. Hier kunnen zij rond rennem boeken uit de kast trekken en op een spelendere wijze leren. Dit gevoel willen we graag mee nemen naar de digitale wereld.
 
 Het idee is om het kind door middel van de chatbot een multimedia product kan vinden op een speelse wijze. Pas als er een handeling moet worden uitgevoerd door een volwassene krijgt het kind een bericht. Dat hij/zij het multimedia product kan bestellen/reserveren met de hulp van een oudere. 
+
+# Week 2
+
+## Designs
+
+### Moodboard
+![Moodboard](https://user-images.githubusercontent.com/15678757/172717269-11afe97a-bf20-4f0b-98f5-47a340fc7851.png)
+
+Om een goede sfeer impressie te krijgen van een chatbot voor kinderen hebben wij een moodbaord gemaakt. Hierin kunnen wij de overeenkomsten zien en verschillen van de chatbots. Wat wij kunnen concluderen is dat er lichte, felle kleuren geruikt worden en er altijd een vriendelijke helper in de vorm van een dier wordt getoond door de chatbot. De knoppen waar de kinderen op kinderen drukken zijn groot en kleurrijk vorm gegeven.
+
+### Persona
+![Persona](https://user-images.githubusercontent.com/15678757/172717920-1a12fe1a-56ea-4bb3-b6ad-3897f8635dbb.png)
+
+Een persona maken en hier mee te werk gaan zal ons dichter bij de doelgroep brengen. Met deze persona geven wij onze doelgroep een gezicht waardoor het makkelijker is om ons in de doelgroep te kunnen verplaatsen. Door het maken van de persona zijn/haar uitingen en quotes kunnen wij ons directer en makkelijker richten op de doelgroep. De persona zal ons helpen de doelgroep beter te doorgronden en te begrijpen.
+
+## Schetsen
+
+### Schets 1
+![Schets 1](https://user-images.githubusercontent.com/15678757/172719042-bb6591b7-99f9-4a2a-bec2-78896112fef2.png)
+Als eerste schets had ik mijn hoofd om een nieuwe start scherm voor oba-junior te maken. Hier wordt de vriendelijke helper al gelijk geintroduceerd en kan je nadat je je naam heb gegeven gelijk op zoek gaan naar een boek, video, zoeken, inspreken of chatten met de vriendelijke helper.
+
+### Schets 2  
+![Schets 2](https://user-images.githubusercontent.com/15678757/172719672-1acbbc2a-fd0e-4d35-9ac1-cdf5521ec827.png)
+Als 2e idee hadden we gekozen voor de vriendelijke helper als aapje. Uit onderzoek bleek dat de aap in de top 3 staat van lievelings dieren voor kinderen. Het idee was dat de aap je mee neemt naar een reis door de jungle van kennis. 
+
+### Schets 3
+![schets 3](https://user-images.githubusercontent.com/15678757/172719935-76f09df1-b17b-4221-b734-600ce7a31d14.png)
+Als 3e idee hebben we het chat scherm van de vriendelijke helper uitgewerkt. Hierbij hebben wij gekeken naar hoe andere chatsystemen dit aanpakken.
+ 
+## Wekelijkse meeting met de opdrachtgever
+Tijdens onze meeting met de opdrachtgever hebben wij ons ideeën gepitcht aan Fatma en Leonore. Hierbij hebben wij laten zien wat er uit ons voor onderzoek is gekomen en welke bevindingen wij hebben gedaan. Leonore en Fatma waren enthousiast over wat wij lieten zien en gaven ons wat tips. Wij konden als we wouden testen op kinderen bij de ObA als we dit van te voren aangeven. Dan zou Leonore dit regelen met de floor manager van de ObA. 
+
+## Code review 1
+De eerste code review was met Justus. Jody en ik hadden nog niet veel code om te laten zien omdat wij de chatbot training van OBI4Wan wouden afwachten. We hadden wel een opzetje gemaakt met NodeJS en express. Justus begreep onze aanpak en zij dat het niet erg was en misschien zelfs juist goed om even af te wachten hoe de chatbot in zijn werk gaat.
+
+## Chatbot training OBI4wan
+Dezelfde dag van onse wekelijkse meetings hebben wij een chatbot-training gehad van OBI4Wan. Hierbij hebben wij geleerd hoe wij de chatbot kunnen inrichten. Deze training was zeer informatief en leuk om te mogen ervaren. Jammer genoeg zijn wij als designers en programmeurs erg gelimiteerd aan deze chatbot. We kunnen weinig variatie aanbrengen hierop en onze 
+
+## Design review 1
+De eerste design review was met Koop. Hierbij heb ik Koop onze iteraties laten zien en dat we hebben gekozen voor het aapje. Hierbij gaf Koop als grapje aan om de aap Aapie (API) te noemen. Dit hebben wij dan ook gedaan als een developer joke.
+
+# Week 3
+
