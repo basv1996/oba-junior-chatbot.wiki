@@ -112,7 +112,7 @@ Kinder kunnen heel snel hun focus kwijt raken als ze bezig zijn. Laat daarom zie
 ### 5. Maak het zo instinctief mogelijk
 Kinderen van deze tijd groeien op met bijna altijd gadgets in hun handen en we zouden ze bijna "digital natives" kunnen noemen. Maar toch baseren kinderen hun kennis op eerdere online ervaringen. Het is dus handig om algemene en bekende design patterns te gebruiken in plaats van nieuwe user interfaces te creëren voor kinderen. Houdt er ook rekening mee dat de jongste gebruikers misschien nog niet eens kunnen lezen. Zorg er dus voor dat het nog steeds makkelijk te gebruiken is voor deze groep.
 
-## Chatbots voor kinderen
+## Tips voor chatbots voor kinderen
 
 **Chatbot moet een meeslepend karakter zijn met veel persoonlijkheid.**
 
