@@ -55,6 +55,7 @@ Kinderen tussen de leefdtijd van 4 tot 8 jaar die samen met hun ouders een boek 
 <!-- De feedback van de opdrachtgever op de (eerste) debriefing is beschreven-->
 
 # Week 1
+Deze week hebben we een 2 dagen minder i.v.m. Hemelvaart.
 
 ## Onderzoek
 ### Welke kinderchatbots bestaan er al? Hoe pakken zij deze ontwerpogave aan.
@@ -180,10 +181,29 @@ Tijdens onze meeting met de opdrachtgever hebben wij ons ideeën gepitcht aan Fa
 De eerste code review was met Justus. Jody en ik hadden nog niet veel code om te laten zien omdat wij de chatbot training van OBI4Wan wouden afwachten. We hadden wel een opzetje gemaakt met NodeJS en express. Justus begreep onze aanpak en zij dat het niet erg was en misschien zelfs juist goed om even af te wachten hoe de chatbot in zijn werk gaat.
 
 ## Chatbot training OBI4wan
-Dezelfde dag van onse wekelijkse meetings hebben wij een chatbot-training gehad van OBI4Wan. Hierbij hebben wij geleerd hoe wij de chatbot kunnen inrichten. Deze training was zeer informatief en leuk om te mogen ervaren. Jammer genoeg zijn wij als designers en programmeurs erg gelimiteerd aan deze chatbot. We kunnen weinig variatie aanbrengen hierop en onze 
+Dezelfde dag van onse wekelijkse meetings hebben wij een chatbot-training gehad van OBI4Wan. Hierbij hebben wij geleerd hoe wij de chatbot kunnen inrichten. Deze training was zeer informatief en leuk om te mogen ervaren. Jammer genoeg zijn wij als designers en programmeurs erg gelimiteerd aan deze chatbot. We kunnen weinig variatie aanbrengen hierop en onze ideeën vielen eigenlijk in het water. De chatbot ondersteunde geen voice recognision en je kon ook geen afbeeldingen toevoegen als knoppen. Iets wat wij wel graag wouden implementeren voor kinderen.
 
 ## Design review 1
 De eerste design review was met Koop. Hierbij heb ik Koop onze iteraties laten zien en dat we hebben gekozen voor het aapje. Hierbij gaf Koop als grapje aan om de aap Aapie (API) te noemen. Dit hebben wij dan ook gedaan als een developer joke.
 
+## chatbot training bespreken met de docenten
+Jody en ik hebben Koop, Sanne en Joost aangesproken om te praten over onze bevindingen van de chatbot training. Wij waren van mening dat wij best gelimiteerd werden met de chatbot van OBI4wan en dat wij geen uitdaging zagen hierin. De docenten waren het allemaal met ons eens. Jody en ik waren ook van mening dat wij onze geleerde skills van deze minor niet kwijt konden met de tools die we hebben gekregen van de ObA. Deze bevinding en keuze zullen zij bij het volgende gesprek met de opdrachtgever bespreken.
+
 # Week 3
+Deze week hebben we een dag minder i.v.m. Pinksteren
+
+De dinsdag hebben wij met Joost in detail besproken hoe wij vieren (beide teams) de chatbot training ervaren hebben bij de ObA. We zijn van mening dat we niet onze skills kwijt kunnen in deze opdracht en waren een beetje teleur gesteld. Hierdoor hadden we een kleine tegenslag. Maar tegenslagen zijn juist goed en daar leer je van. Dit is dus een mooie bevinding geweest van hoe wij het in ieder geval niet willen gaan aanpakken.
+
+Terug naar de tekentafel maar weer.
+
+## Design
+### Schets 4
+![Schets 4](https://user-images.githubusercontent.com/15678757/172720572-ebcd621b-810b-4e83-b739-0f9cc0b311a7.png)
+Voor ons nieuwe concept hadden Jody en ik bedacht om het kind op een speelse manier door een formulier heen te laten gaan. Hierbij verteld het kind wat hij graag wilt zoeken en de vriendelijke helper helpt hem hierbij.
+
+## Design review 2
+Deze design review was bij Sanne
+
+## Code review 2
+Deze code review was bij Joost...
 
