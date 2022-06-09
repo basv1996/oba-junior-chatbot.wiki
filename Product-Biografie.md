@@ -181,7 +181,7 @@ Tijdens onze meeting met de opdrachtgever hebben wij ons ideeën gepitcht aan Fa
 De eerste code review was met Justus. Jody en ik hadden nog niet veel code om te laten zien omdat wij de chatbot training van OBI4Wan wouden afwachten. We hadden wel een opzetje gemaakt met NodeJS en express. Justus begreep onze aanpak en zij dat het niet erg was en misschien zelfs juist goed om even af te wachten hoe de chatbot in zijn werk gaat.
 
 ## Chatbot training OBI4wan
-Dezelfde dag van onse wekelijkse meetings hebben wij een chatbot-training gehad van OBI4Wan. Hierbij hebben wij geleerd hoe wij de chatbot kunnen inrichten. Deze training was zeer informatief en leuk om te mogen ervaren. Jammer genoeg zijn wij als designers en programmeurs erg gelimiteerd aan deze chatbot. We kunnen weinig variatie aanbrengen hierop en onze ideeën vielen eigenlijk in het water. De chatbot ondersteunde geen voice recognision en je kon ook geen afbeeldingen toevoegen als knoppen. Iets wat wij wel graag wouden implementeren voor kinderen.
+Dezelfde dag van onse wekelijkse meetings hebben wij een chatbot-training gehad van OBI4Wan. Hierbij hebben wij geleerd hoe wij de chatbot kunnen inrichten. Deze training was zeer informatief en leuk om te mogen ervaren. Jammer genoeg zijn wij als designers en programmeurs erg gelimiteerd aan deze chatbot. We kunnen weinig variatie aanbrengen hierop en onze ideeën vielen eigenlijk in het water. De chatbot is in te stellen als een soort wordpress plugin en je kan door middel van drag-and-drop en klikken de hele chatbot in elkaar zetten. De chatbot is hierdoor enorm gebruiksvriendelijk voor mensen zonder technische kennis. De chatbot ondersteunde geen voice recognision en je kon ook geen afbeeldingen toevoegen als knoppen. Iets wat wij wel graag wouden implementeren voor kinderen.
 
 ## Design review 1
 De eerste design review was met Koop. Hierbij heb ik Koop onze iteraties laten zien en dat we hebben gekozen voor het aapje. Hierbij gaf Koop als grapje aan om de aap Aapie (API) te noemen. Dit hebben wij dan ook gedaan als een developer joke.
@@ -201,9 +201,16 @@ Terug naar de tekentafel maar weer.
 ![Schets 4](https://user-images.githubusercontent.com/15678757/172720572-ebcd621b-810b-4e83-b739-0f9cc0b311a7.png)
 Voor ons nieuwe concept hadden Jody en ik bedacht om het kind op een speelse manier door een formulier heen te laten gaan. Hierbij verteld het kind wat hij graag wilt zoeken en de vriendelijke helper helpt hem hierbij.
 
+### Eerste opzet met code
+![First draft](https://user-images.githubusercontent.com/15678757/172797203-0efe63ea-02d9-4c4f-b046-f7adf6df990d.png)
+Om een werkend prototype te hebben hebben Jody en ik een mini chatbot gebouwd. Hierbij opent er zich er een modaal venster waar het kind mee kan interacteren om op zoek te gaan naar een leuk boek, informatieboek of een voorleesboek.
+
+## Wekelijkse meeting met de opdrachtgever 
+Tijdens deze meeting was Fatma online aanwezig i.v.m. ziek zijn. Tevens was Marc (van de ObA en project 1 uit de minor) aanwezig om ons extra ondersteuning aan te bieden. Tijdens deze wekelijkse meeting hebben wij de opdrachtgevers laten weten dat wij niet verder gaan metde chatbot van OBI4wan. Dit vonen we een beetje vervelend om mee te delen en Marc gaf aan ons aan dat hij het wel begreep en gaf ons al tip mee voor in de toekomst dat je dit beter eerder had commun9ceren via whatsapp of mail. Na deze beslissing te hebben medegedeeld hebben wij onze nieuwe concepten getoond aan de opdrachtgever.
+
 ## Design review 2
-Deze design review was bij Sanne
+Deze week had ik mijn design review bij Sanne. Ik had niet veel te laten zien omdat Jody en ik het hele project op de schop hebben gegooid. Hierbij heb ik wel ons idee kunnen pitchen en de eerste schets kunnen laten zien.
 
 ## Code review 2
-Deze code review was bij Joost...
+De code review bij Joost verliep prima. Joost liet van iedereen die aanwezig was de code zien en hij ging feedback geven op de geschreven code. Tevens vroeg hij ook aan de andere aanwezige studenten voor peerfeedback. Omdat Jody en ik nog niet veel konden laten zien voor deze review hebben wij jammer genoeg weinig feedback kunnen krijgen. Ons plan is om een inhaal slag te maken de aankomende dagen voor dit project i.v.m. de tegenslag van de chatbot-training.
 
