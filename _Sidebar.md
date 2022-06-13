@@ -1,2 +1,5 @@
 * [Debriefing](https://github.com/basv1996/oba-junior-chatbot/wiki/Debriefing)
 * [Week 1](https://github.com/basv1996/oba-junior-chatbot/wiki/Week-1)
+* [Design Rationale](https://github.com/basv1996/oba-junior-chatbot/wiki/Design-Rationale)
+* [Productbiografie](https://github.com/basv1996/oba-junior-chatbot/wiki/Product-Biografie)
+* [Reflectie]()
