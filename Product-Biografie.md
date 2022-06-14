@@ -214,3 +214,19 @@ Deze week had ik mijn design review bij Sanne. Ik had niet veel te laten zien om
 ## Code review 2
 De code review bij Joost verliep prima. Joost liet van iedereen die aanwezig was de code zien en hij ging feedback geven op de geschreven code. Tevens vroeg hij ook aan de andere aanwezige studenten voor peerfeedback. Omdat Jody en ik nog niet veel konden laten zien voor deze review hebben wij jammer genoeg weinig feedback kunnen krijgen. Ons plan is om een inhaal slag te maken de aankomende dagen voor dit project i.v.m. de tegenslag van de chatbot-training.
 
+## Prototype 2
+![Prototype 2](https://user-images.githubusercontent.com/66092262/173247630-c7247a4f-3318-432d-8ef2-a4b23b9d5520.png)
+De applicatie voor ObA-Junior hebben wij verder uitgewwerkt met code. Wij hebben een kleine rebranding gedaan van de Oba-Junior website en hierbij een chatbot bij gemaakt. De doelgroep (kinderen van 6) kunnen interacteren met de chatbot. Deze spreekt ook naar de gebruiker als er ergens op geklikt wordt.
+
+
+### Rebranding
+We hebben nog paar aanpassingen gedaan ten opzichte van het eerste ontwerp. We hebben er bijvoorbeeld voor gekozen om knoppen naar onderen te verplaatsen. Dit heeft Vitaly Friedman(beroemde UX designer & Developer) laten weten. Dit is omdat de gebruiker op een telefoon of iPad anders met zijn vingers/hand over de afbeeldingen van de boeken gaat.
+![Prototype 2 verbeterd](https://user-images.githubusercontent.com/66092262/173247785-f02d2c7b-25f4-4cb2-bc49-60d8c10b903a.png)
+
+### Chatbot functie
+Voor het eerste opzetje hebben we een start gemaakt aan de chatbot. Wij willen op een kleurrijke en speelse manier kinderen door de chatbot laten gaan. De knoppen zijn zo vorm gegeven dat het als echte knoppen lijken en er wordt tegen het kind wordt voorgelezen wat er staat als hij/zij met de muis er over heen gaat. Indien een kind van 6 nog niet genoeg vaardigheden heeft om zelf te lezen.
+![chatbot](https://user-images.githubusercontent.com/66092262/173247777-317deef6-cd2b-4d87-9a86-1230baa0c6c2.png)
+
+
+# Week 4
+We hebben enorme sprongen gemaakt en zijn verder gaan werken aan de chatbot. We gaan deze week de vriendelijke helper implementeren aan de chatbot en ons design testen op kinderen. We stellen hierbij hoge eisen aan onszelf en snel aankomende deadlines. Voor aankomende dinsdag middag willen wij ons concept klaar hebben om in de middag te gaan testen met de doelgroep. Hierna kunnen we gaan relativeren en onze resulatten mee nemen naar een volgend concept. Deze bevindingen willen wij woensdag ochtend gelijk met de opdrachtgever delen. Hierna kunnen wij de 
