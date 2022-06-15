@@ -229,4 +229,6 @@ Voor het eerste opzetje hebben we een start gemaakt aan de chatbot. Wij willen o
 
 
 # Week 4
-We hebben enorme sprongen gemaakt en zijn verder gaan werken aan de chatbot. We gaan deze week de vriendelijke helper implementeren aan de chatbot en ons design testen op kinderen. We stellen hierbij hoge eisen aan onszelf en snel aankomende deadlines. Voor aankomende dinsdag middag willen wij ons concept klaar hebben om in de middag te gaan testen met de doelgroep. Hierna kunnen we gaan relativeren en onze resulatten mee nemen naar een volgend concept. Deze bevindingen willen wij woensdag ochtend gelijk met de opdrachtgever delen. Hierna kunnen wij de 
+We hebben enorme sprongen gemaakt en zijn verder gaan werken aan de chatbot. We gaan deze week de vriendelijke helper implementeren aan de chatbot en ons design testen op kinderen. We stellen hierbij hoge eisen aan onszelf en snel aankomende deadlines. Voor aankomende dinsdag middag willen wij ons concept klaar hebben om in de middag te gaan testen met de doelgroep. Hierna kunnen we gaan relativeren en onze resultaten mee nemen naar een volgend concept. Deze bevindingen willen wij woensdag ochtend gelijk met de opdrachtgever delen. Hierna kunnen wij de test bevindingen gaan implementeren en verwerken in een nieuw concept.
+
+## Prototype verder uitgewerkt.
