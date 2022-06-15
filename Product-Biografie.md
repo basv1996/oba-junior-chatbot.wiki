@@ -320,3 +320,7 @@ Ik ben verder gegaan aan de iconen uit te werken voor de knoppen. Een icoon geef
 Verder heb ik gewerkt aan de overzichts pagina en `mijn boekenkast` pagina.
 ![overzichts pagina](https://user-images.githubusercontent.com/66092262/173804301-0424fe2c-fbfb-4be7-ba54-37270a34eb49.png)
 ![mijn boekenkast](https://user-images.githubusercontent.com/66092262/173804313-a5e45f56-a9fe-4c26-bdc5-4664200336f5.png)
+
+## Meeting met de opdrachtgever
+Tijdens onze wekelijkse meeting bij de OBA hebben we ons prototype gepresenteerd aan de product owner. Zij waren gelijk erg enthousiast over ons prototype en hebben positieve feedback ontvangen. Hij was erg tevreden over de chatbot functionaliteit. Er werd ons wel verteld dat de functionaliteit van het interacteren met het aapje een negatieve feedback gaf. Wij hadden namelijk toegevoegd dat als je op het aapje klikt dat deze dan tegen je praat en vraagt of je wil stoppen met hem aan te raken (auw!, he!, niet doen!). Deze feedback nemen wij mee naar ons volgende iteratie.
+We hebben met de ObA afgesproken dat we komende week zouden gaan werken aan de overview en detail pagina. Wel werd er erg positief gereageerd op het feit dat je een soort kleine interactie hebt met het aapje.
