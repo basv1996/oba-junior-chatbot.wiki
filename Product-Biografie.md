@@ -231,4 +231,92 @@ Voor het eerste opzetje hebben we een start gemaakt aan de chatbot. Wij willen o
 # Week 4
 We hebben enorme sprongen gemaakt en zijn verder gaan werken aan de chatbot. We gaan deze week de vriendelijke helper implementeren aan de chatbot en ons design testen op kinderen. We stellen hierbij hoge eisen aan onszelf en snel aankomende deadlines. Voor aankomende dinsdag middag willen wij ons concept klaar hebben om in de middag te gaan testen met de doelgroep. Hierna kunnen we gaan relativeren en onze resultaten mee nemen naar een volgend concept. Deze bevindingen willen wij woensdag ochtend gelijk met de opdrachtgever delen. Hierna kunnen wij de test bevindingen gaan implementeren en verwerken in een nieuw concept.
 
-## Prototype verder uitgewerkt.
+## Meeting met de project coach
+De maandag middag hebben wij een meeting gehad met Joost Faber onze project coach. Hierbij hebben wij ons tweede prototype laten zien en ons plan voor de rest van de week uitgelegd. Wij wouden voor morgen (dinsdag) ons prototype gaan testen op de BSO. Joost Heeft aan ons gevraagd of dit haalbaar was voor de volgende dag voor een volledig testbaar prototype. Wij hebben aangegeven dat we eigenlijk alleen willen testen of de doelgroep  met de chatbot over weg kan. Hier gaf Joost aan dat hij het met ons plan eens was. Wij hebben daarna aangegeven dat dit ons wel zal lukken voor de dinsdag middag.
+
+## Prototype voor de test.
+Wij zijn er nog niet aan toe gekomen om iconen te maken voor de filter keuzes. Wel hebben we een happy flow weten te maken die geheel werkt. We kunnen dus gewoon gaan testen of de interactie van de chatbot werkt en of kinderen het zullen begrijpen. 
+![prototype chatbot om te testen](https://user-images.githubusercontent.com/66092262/173639959-55015e9c-0693-481a-96ca-78fb79c64a7a.png)
+![prototype hoofdscherm](https://user-images.githubusercontent.com/66092262/173660819-1e55fcba-6e5d-4b9c-869b-7128daeda0b0.png)
+
+## Gebruikers test 1 (14-06-2022)
+Jody en Ik hebben ons prototype gaan testen bij een BSO. Hier kunnen wij gaan testen met de exacte doelgroep. Hier hebben wij toestemming voor gevraagd. I.v.m. privacy hebben wij hier geen foto's van kunnen maken.
+
+### Testplan
+
+We hadden als doel om te kijken of de interactie binnen de chatbot duidelijk zou zijn en of kinderen het zouden gaan begrijpen. We hebben een aantal kinderen van 6 ons prototype laten testen op de laptop. We gaven de kinderen de opdracht om een boek uit te gaan zoeken wat hij/zij leuk vindt door middel van de chatbot. Aangezien we toestemming aan de ouders moesten vragen om de test op te nemen hebben we de taken verdeeld. Ik ben gaan observeren en notities bij gaan houden en Jody is met de testpersoon gaan zitten en heeft de test in de juiste richting geholpen.
+
+### Opdracht voor testpersonen
+- Zoek een boek over detectives die je zelf wilt gaan lezen.
+
+## Notities bij de test
+### persoon 1
+
+   - klikte te snel door
+   - kwam uiteindelijk wel bij een resultaat
+
+### persoon 2
+
+   - komt zonder probleem bij een resultaat
+
+### persoon 3
+
+  -  klikte te snel door
+  - heeft weinig geduld voor de chatbot
+  - komt op resultaten pagina
+
+### persoon 4
+
+  -  klikte te snel door
+  -  laat de chatbot niet uitpraten
+  -  komt wel op resultaten pagina
+
+### persoon 5
+
+  - komt wel op resultaten pagina
+
+## Vragen voor na de test
+### Vind je het aapje leuk of wil je liever iets anders?
+
+   - ja
+   - vindt honden leuker
+   - ja
+   - geeft na paar keer doorvragen aan te willen kiezen
+   - ja
+
+### Kon je lezen wat er op de knopjes stond?
+
+   - ja
+   - ja
+   - ja
+   - ja
+   - ja
+
+### Heb je kunnen vinden wat je leuk vindt?
+
+   - nee
+   - nee
+   - nee
+   - nee
+   - nee
+
+## Conclusie
+
+Uit de test is gebleken dat de kinderen de spraak niet nodig hebben op het moment dat je over de knop gaat met je muis. Dit zorgt er ook voor dat de spraak door elkaar gaat, omdat veel kinderen snel willen doorklikken. Ze kunnen namelijk al zelf lezen en begrijpen ook wat er van hun verwacht wordt bij de knoppen. Het karakter vinden ze leuk, maar ze zouden het ook wel leuk vinden als ze een ander karakter konden kiezen. Ze hebben alleen niet gevonden wat ze leuk vinden. Dit komt vooral omdat we nog niet alle keuzes hadden uitgewerkt. Dit ligt dus niet aan de chatbot maar meer aan hoe ver onze applicatie is uitgewerkt.
+ 
+## Vervolgstappen
+
+   - spraak op hover eruit halen
+   - zorgen dat de spraak gaat op moment dat het pas nodig is bij de chatbot
+   - alle keuzes uitwerken
+
+## Prototype verder uit werken na testen
+
+Jody is verder gegaan met de chatbot te verbeteren. De spraak voor de knoppen hebben wij er uit gehaald en er voor gezorgt dat de tekst van de jaapie de aap even snel loopt als dat hij het spreekt. We hebben er ook voor gekozen om de achtergrond aan te passen naar een een zachtere kleur blauw. Het blauw wat wij eerst haadden was iets te overheersend en deze wouden wij wat subtieler inbrengen.
+
+Ik ben verder gegaan aan de iconen uit te werken voor de knoppen. Een icoon geeft altijd extra duidelijkheid dan een stukje tekst. Deze hebben wij toegevoegd aan het prototype.
+![Nieuwe versie prototype](https://user-images.githubusercontent.com/66092262/173659086-dc684564-b48f-44bc-85f6-3d58b31861e7.png)
+
+Verder heb ik gewerkt aan de overzichts pagina en `mijn boekenkast` pagina.
+![overzichts pagina](https://user-images.githubusercontent.com/66092262/173804301-0424fe2c-fbfb-4be7-ba54-37270a34eb49.png)
+![mijn boekenkast](https://user-images.githubusercontent.com/66092262/173804313-a5e45f56-a9fe-4c26-bdc5-4664200336f5.png)
