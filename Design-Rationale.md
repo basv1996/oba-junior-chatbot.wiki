@@ -52,6 +52,10 @@ Opgroeien in een digitale wereld betekent van jongs af aan digitale competenties
 De ObA wilt graag een chatbot voor kinderen vanaf 6 jaar. Via deze chatbot kan deze doelgroep bij een een digitaal media product uitkomen. De chatbot moet zo gemaakt worden dat kinderen met plezier naar de ObA-Junior website gaan om weer met de chatbot te gaan praten.
 
 # Oplossing
+
+Onze eerste idee was om te kijken welke oplossingen zijn er al voor dit probleem. Bestaan er al kinder chat bots waar kinderen mee kunnen praten? Die bestonden wel alleen waren deze niet echt leuk en speels. Het had allemaal een standaard chatbox layout en als icoon een gappig figuur. De chatbots waren dus gelimiteerd aan een bepaald systeem?
+In de 2e week van ons project hebben wij van Obi4Wan een chatbot training gehad over hoe hun chatbot systeem werkt. Dit was een klap in het gezicht voor ons want dit bleek erg makkelijk en veel knip, plak en sleep werk. Dit leek ons te simpel om te gaan maken. Dit probleem hebben wij voorgelegd bij alle coaches van de minor en zijn tot de conclusie gekomen om zelf vanaf scratch iets te bouwen.
+
 ![Jaapie de aap](https://user-images.githubusercontent.com/15678757/174792691-67b27a07-e7f4-4d86-91f8-9d9edcd9015a.png)
 
 Jaapie de aap is onze oplosing voor een leuke interactie tussen de doelgroep en de Oba-Junior website. Er zijn 5 belangrijke UX principes om mee te nemen in ontwerpen voor kinderen.
@@ -63,6 +67,7 @@ Jaapie de aap is onze oplosing voor een leuke interactie tussen de doelgroep en 
 - Maak het zo instinctief mogelijk
 
 Door deze 5 principes in ons design mee te nemen hebben wij Jaapie de aap gemaakt. Uit ons vooronderzoek kwam naar voren dat de aap een van de meest favoriete dieren van kinderen is. Hieruit is Jaapie de aap ontstaan. Kinderen Kunnen door middel van een nagabootste chatbot met Jaapie een boek vinden. 
+
 Jaapie praat tegen je en vraagt naar welke onderwerpen je op zoek bent. Na een paar vragen wordt er een resulatten scherm getoond waarbij de kinderen door hun gefilterde lijst kunnen gaan.
 ![Jaapie toont boeken resultaten](https://user-images.githubusercontent.com/15678757/174796753-f36d0a73-4e36-4382-81b5-e3acd5d58908.jpeg)
 
