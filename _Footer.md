@@ -1,0 +1,1 @@
+Bas Vugts | 500718111 | Minor web design & development | Meesterproef | OBA-chatbot | Productbiografie
