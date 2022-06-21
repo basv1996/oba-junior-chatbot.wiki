@@ -340,5 +340,8 @@ Deze week had ik mijn design review met Vasilis. Ik heb aan hem het prototype la
 ![afbeelding](https://user-images.githubusercontent.com/15678757/174888337-043d0c94-e9d2-42a9-b559-d63f46356921.png)
 ![afbeelding](https://user-images.githubusercontent.com/15678757/174888369-4ce2ce15-e849-4e6e-86dc-c37c76f77ed8.png)
 
+# Week 5
+De laatste week is aangebroken en het zijn de laatste puntjes op de i. De chatbot is bijna zo goed als af alleen hij moet nog een beetje getweakt worden. Tevens gaan Jody en ik onze code refactoren zodat deze korter wordt en beter leesbaarder. Ook gaan we de flow van de chatbot beter maken en uitgebreider. Dit willen we af hebben voor de woensdag middag omdat we donderdag al moeten presenteren voor de opdrachtgever. We moetn ook onze app online zetten maar ik voorzie heen geen problemen mee.
 
+## presenteren aan de opdrachtgever
 
