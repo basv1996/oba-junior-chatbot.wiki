@@ -324,3 +324,21 @@ Verder heb ik gewerkt aan de overzichts pagina en `mijn boekenkast` pagina.
 ## Meeting met de opdrachtgever
 Tijdens onze wekelijkse meeting bij de OBA hebben we ons prototype gepresenteerd aan de product owner. Zij waren gelijk erg enthousiast over ons prototype en hebben positieve feedback ontvangen. Hij was erg tevreden over de chatbot functionaliteit. Er werd ons wel verteld dat de functionaliteit van het interacteren met het aapje een negatieve feedback gaf. Wij hadden namelijk toegevoegd dat als je op het aapje klikt dat deze dan tegen je praat en vraagt of je wil stoppen met hem aan te raken (auw!, he!, niet doen!). Deze feedback nemen wij mee naar ons volgende iteratie.
 We hebben met de ObA afgesproken dat we komende week zouden gaan werken aan de overview en detail pagina. Wel werd er erg positief gereageerd op het feit dat je een soort kleine interactie hebt met het aapje.
+
+## Code review 3
+Deze week had ik weer een code review met Joost. Er was een stuk code waar ik tegen aan liep. Op de landingspagina van de ObA-junior werkten de terug en doorgaan knoppen niet lekker. Joost heeft samen met mij naar de code gekeken en gaf wat hints hoe ik de code hiervoor robuuster kon maken. Dit heb ik dan ook globaal als aantekeningen opgeschreven en ben hierna mee aan de slag gegaan. Dit heeft geresulteerd in dat de knoppen nu goed werken en niet dat de knoppen van een andere slider werken als je op een andere slider klikt. 
+Joost gaf ook aan om een fallback te hebben voor als de javascript het niet deed. Hierom heb ik ervoor gekozen om de carrousel niet alleen knoppen te geven maar ook een scrollbar.
+![carrousel met scrollbar](https://user-images.githubusercontent.com/15678757/174880509-a7c1ef47-5e2a-4875-a5f0-29a70f192ab1.png)
+
+
+## Design review 3
+Deze week had ik mijn design review met Vasilis. Ik heb aan hem het prototype laten zien en hij vond het enorm leuk om te zien. Ik kreeg als tip om de stem van de aap de Belgische stem te geven. Deze komt zachter en vriendelijker over. Tevens gaf, net zoals de opdrachtgever, Vasilis aan dat het beter is om jaapie geen negatieve feedback te laten zeggen aan de kinderen.
+
+## Prototype 3
+![afbeelding](https://user-images.githubusercontent.com/15678757/174888385-ed5745a5-8873-4c19-b6d5-2d5b893c6a4e.png)
+![afbeelding](https://user-images.githubusercontent.com/15678757/174888405-33963e95-6b39-4224-933c-d4824ec90207.png)
+![afbeelding](https://user-images.githubusercontent.com/15678757/174888337-043d0c94-e9d2-42a9-b559-d63f46356921.png)
+![afbeelding](https://user-images.githubusercontent.com/15678757/174888369-4ce2ce15-e849-4e6e-86dc-c37c76f77ed8.png)
+
+
+
