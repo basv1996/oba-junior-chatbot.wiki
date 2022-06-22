@@ -22,7 +22,7 @@ Ik voel mij comfortabel met git commando's in de CLI toe te passen. Er zijn geen
 Tijdens dit project hebben wij met de SpeechSynthesis API gewerkt. Dit hadden wij nog niet eerder gedaan en was in het begin een kleine uitdaging. NAderhand bleekt deze API best simpel te implementeren. Ik voel mij nu ook comfortabel genoeg om te zeggen dat ik begrijp hoe de API in z'n werk gaat.
 
 ### Leerdoel 3
-Ik vind dit niet dat ik dit leerdoel heb behaald. Ik vind het nog best lastig om een opdrachtgever aan te spreken en "eng" om ze aan te spreken met dt ik de specialist ben. Ik voel mij nog niet echt als specialist maar meer als een student die nog in zijn leer process zit. Ik ben er wel beter in geworden maar nog niet op het niveau dat ik zou willen hebben bereikt.
+Ik vind dit niet dat ik dit leerdoel heb behaald. Ik vind het nog best lastig om een opdrachtgever aan te spreken en "eng" om ze aan te spreken met dt ik de specialist ben. Ik voel mij nog niet echt als specialist maar meer als een student die nog in zijn leer process zit. Ik ben er wel beter in geworden maar nog niet op het niveau dat ik zou willen hebben bereikt. In het begin hadden wij een beetje een stroeve start en hielden wij de opdrachtgevers niet op de hoogte van onze voorderingen. Dit kregen wij in week 3 te horen. Hierna hebben wij meer contact gehad met onze opdrachtgevers.
 
 #### Leerdoel 4
 Het was niet nodig om een framework te gebruiken voor onze applicatie. Dat is best wel jammer omdat ik daar graag meer oefening in had gewild. Voor de opdracht was dat gewoon overkill geweest. Hoe wij onze applicatie hebben opgebouwd is het prima voor de functionaliteit die het heeft.
