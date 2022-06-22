@@ -1,8 +1,6 @@
 > _In de Design Rationale schrijf je de [debriefing](https://github.com/cmda-minor-web/meesterproef-2122/blob/main/Debriefing.md), de probleem-definitie, toon je de oplossing en schrijf je een uitleg van de code. De Design Rationale is een verantwoording van je ontwerp. Als je in een team werkt kun je de Design Rationale als team schrijven. (TIP: Doe dit dan in de project repo)_
 
-# Debriefing
-<!-- Debriefing die je hebt geschreven voor de opdrachtgever-->
- 
+# Debriefing 
 ### Contactgegevens
 Naam: Leonore Snoek
 Email: l.snoek@amsterdam.nl
@@ -71,5 +69,14 @@ Door deze 5 principes in ons design mee te nemen hebben wij Jaapie de aap gemaak
 Jaapie praat tegen je en vraagt naar welke onderwerpen je op zoek bent. Na een paar vragen wordt er een resulatten scherm getoond waarbij de kinderen door hun gefilterde lijst kunnen gaan.
 ![Jaapie toont boeken resultaten](https://user-images.githubusercontent.com/15678757/174796753-f36d0a73-4e36-4382-81b5-e3acd5d58908.jpeg)
 
-
 # Uitleg van de code
+In ons project hebben we gebruik gemaakt van zowel server-side als client-side JavaScript. We hebben in eerste instantie geprobeerd om de belangrijke dingen server-side te renderen en de extra functionaliteiten client-side te renderen. Maar gezien de chatbot een overlay page is moeten bepaalde core-functionaliteiten met client-side JavaScript.
+
+Hieronder is een overzicht te zien van alle client-side JavaScript bestanden.
+<img width="706" alt="Schermafbeelding 2022-06-22 om 18 44 58" src="https://user-images.githubusercontent.com/66092262/175092349-4107e56e-2928-4dcd-8640-d290c250ab2d.png">
+
+Voor het overzicht geldt dat de pijltjes import en exports van functies moeten voorstellen. Het pijltje komt van een blok waar de functie uit wordt geëxporteerd en de functie die te zien is wordt geëxporteerd. Het blokje waar het pijltje aankomt is het blokje waar de functie wordt geïmporteerd. 
+
+Verders is de code ook nog voorzien van comments. Hierdoor zou de code al duidelijk genoeg moeten zijn.
+
+Het renderen van de pagina's is gedaan met express en ejs als template engine. De chatbot is een ejs partial die tevoorschijn komt op moment dat de gebruiker klikt op de button. Om de API server-side op te halen heb ik Axios gebruikt. Client-side heb ik gewoon fetch gebruikt om de API data op te halen.
