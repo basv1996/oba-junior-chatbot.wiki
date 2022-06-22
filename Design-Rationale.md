@@ -19,7 +19,7 @@ Zelfs het nieuws wordt op een conversational manier overgebracht via stories van
 Wat als we kinderen en jongeren al vanaf de eerste digitale kennismaking zoeken en vragen spelenderwijs aanleren?!
 
 ### Code voor kinderrechten
-Overzicht van debeginselen, Hier worden de 10 principes van designen voor kinderen beschreven
+Overzicht van de beginselen, Hier worden de 10 principes van designen voor kinderen beschreven
 
 ### Opdrachtomschrijving
 #### Design Challenge
@@ -51,7 +51,7 @@ De ObA wilt graag een chatbot voor kinderen vanaf 6 jaar. Via deze chatbot kan d
 
 # Oplossing
 
-Onze eerste idee was om te kijken welke oplossingen zijn er al voor dit probleem. Bestaan er al kinder chat bots waar kinderen mee kunnen praten? Die bestonden wel alleen waren deze niet echt leuk en speels. Het had allemaal een standaard chatbox layout en als icoon een gappig figuur. De chatbots waren dus gelimiteerd aan een bepaald systeem?
+Onze eerste idee was om te kijken welke oplossingen zijn er al voor dit probleem. Bestaan er al kinder chat bots waar kinderen mee kunnen praten? Die bestonden wel alleen waren deze niet echt leuk en speels. Het had allemaal een standaard chatbox layout en als icoon een grappig figuur. De chatbots waren dus gelimiteerd aan een bepaald systeem?
 In de 2e week van ons project hebben wij van Obi4Wan een chatbot training gehad over hoe hun chatbot systeem werkt. Dit was een klap in het gezicht voor ons want dit bleek erg makkelijk en veel knip, plak en sleep werk. Dit leek ons te simpel om te gaan maken. Dit probleem hebben wij voorgelegd bij alle coaches van de minor en zijn tot de conclusie gekomen om zelf vanaf scratch iets te bouwen.
 
 ![Jaapie de aap](https://user-images.githubusercontent.com/15678757/174792691-67b27a07-e7f4-4d86-91f8-9d9edcd9015a.png)
@@ -66,13 +66,14 @@ Jaapie de aap is onze oplosing voor een leuke interactie tussen de doelgroep en 
 
 Door deze 5 principes in ons design mee te nemen hebben wij Jaapie de aap gemaakt. Uit ons vooronderzoek kwam naar voren dat de aap een van de meest favoriete dieren van kinderen is. Hieruit is Jaapie de aap ontstaan. Kinderen Kunnen door middel van een nagabootste chatbot met Jaapie een boek vinden. 
 
-Jaapie praat tegen je en vraagt naar welke onderwerpen je op zoek bent. Na een paar vragen wordt er een resulatten scherm getoond waarbij de kinderen door hun gefilterde lijst kunnen gaan.
+Jaapie praat tegen je en vraagt naar welke onderwerpen je op zoek bent. Na een paar vragen wordt er een resultaten scherm getoond waarbij de kinderen door hun gefilterde lijst kunnen gaan. De kinderen worden op deze manier op een speelse wijze door een filter proces heen geholpen. Het
+
 ![Jaapie toont boeken resultaten](https://user-images.githubusercontent.com/15678757/174796753-f36d0a73-4e36-4382-81b5-e3acd5d58908.jpeg)
 
 # Uitleg van de code
 In ons project hebben we gebruik gemaakt van zowel server-side als client-side JavaScript. We hebben in eerste instantie geprobeerd om de belangrijke dingen server-side te renderen en de extra functionaliteiten client-side te renderen. Maar gezien de chatbot een overlay page is moeten bepaalde core-functionaliteiten met client-side JavaScript.
 
-Hieronder is een overzicht te zien van alle client-side JavaScript bestanden.
+Hieronder is een overzicht te zien van alle client-side JavaScript bestanden. </br>
 <img width="706" alt="Schermafbeelding 2022-06-22 om 18 44 58" src="https://user-images.githubusercontent.com/66092262/175092349-4107e56e-2928-4dcd-8640-d290c250ab2d.png">
 
 Voor het overzicht geldt dat de pijltjes import en exports van functies moeten voorstellen. Het pijltje komt van een blok waar de functie uit wordt geëxporteerd en de functie die te zien is wordt geëxporteerd. Het blokje waar het pijltje aankomt is het blokje waar de functie wordt geïmporteerd. 
