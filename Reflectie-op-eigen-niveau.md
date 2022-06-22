@@ -30,24 +30,24 @@ Het was niet nodig om een framework te gebruiken voor onze applicatie. Dat is be
 # Wat heb ik geleerd
 Tijdens dit project heb ik veel geleerd. Ik wist wel van een voice en speech API af omdat tijdens de minor andere klasgenoten hier mee hadden gewerkt. Ik heb geleerd hoe deze API te werk gaat en hoe ik hem kan implementeren. Ik ben hier enthousiast over geworden en heb mij er hierom ook erg in verdiept. Tevens heb ik geleerd dat als je gaat designen voor Kinderen dat je veel meer moet opletten of fouten opvangen. Kinderen horen continue feedback te krijgen en beloningen. Tevens is het goed om kinderen een vrolijke en vriendelijek digitale helper te geven die hun rondleidt door de website of applicatie heen.
 
-
-# WAFS
+# De vakken toepassen in de meesterproef
+## Web App From Scratch
 Het idee van Web App From Scratch was dat je een API call kon maken en hierbij de UI stack toepast. Tevens was het idee om zonder frameworks en/ of libraries ging werken. In dit project hebben wij daarom ook zonder frameworks gewerkt, maar hebben we wel libraries gebruikt. Maar voor de rest was alles vanilla HTML, CSS en JavaScript. Ook maken we gebruik van een paar web API's. De SpeechSynthesis en history API. 
 
-# CSS to the rescue
+## CSS to the rescue
 Tijdens CSS to the rescue heb ik geleerd over custom propeerties. Deze hebben we ook toegepast in ons werk. Tevens hebben wij de verschillende variates van selectoren zoals first-child en nth-of-type kunnen toepassen in onze code. Het was ook leuk om met de keyframes animatie weten toe te voegen aan onze applicatie. Doormiddel van de lessen van Sanne over CSS hebben wij onze avatar (Jaapie de aap) ook volledige gemaakt doormiddel van CSS.
 
-#Progressive Web Apps
+## Progressive Web Apps
 Met progressive web apps hebben we geleerd over het gebruik van packages en werken op de server. We hebben gebruik gemaakt van packages zoals nodemon om de server automatisch te kunnen starten en axios. Axios is is een eenvoudige op promise gebaseerde HTTP-client voor de browser en node.js. Onze pagina's worden ook server side gerenderd. Wij hebben helaas geen Serive-Worker kunnen toevoegen aan onze applicatie. De voornaamste reden hiervoor is dat we net te weinig tijd hadden voor het eindproduct. 
 
 
-# BT
+## Browser Technologies
 Tijdens het project hebben we wel nagedacht over accessibility. Hierom hebben wij er ook voor gezorgt dat de knoppen te bedienen zijn met de tab-toets. Ook hebben wij semantische HTML toegepast in onze applicatie. Dit is voor ons wel de standaard om toe te passen. Tevens hebben wij bij de carrousel ervoor gezorgt dat deze ook nog te bedienen is zonder JavaScript. Hierdoor hebben wij wij ook Progressive Enhancemt toegepast.
 
-#HCD
+## Human Centered Design
 Voor HCD hebben wij toe kunnen passen dat je het design eerst moet testen op echta mensen en vanaf daar je concept verder moet aanpassen. Dit hebben wij gedaan door te gaan testen met de doelgroep op een BSO. Tevens hebben wij de feature `add-nonsense` toegevoegt aan onze applicatie. Je kan namelijk als je op jaapie klikt hem kietelen. Jaapie geeft dan als response dat het kietelt als je op hem klikt.
 
-# Real-time-web
+## Real-time-web
 We hebben niks wat betreft Real Time web in onze applicatie. Dat komt omdat het niet nodig is met ons concept.
 
 
