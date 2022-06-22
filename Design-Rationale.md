@@ -56,7 +56,7 @@ In de 2e week van ons project hebben wij van Obi4Wan een chatbot training gehad 
 
 ![Jaapie de aap](https://user-images.githubusercontent.com/15678757/174792691-67b27a07-e7f4-4d86-91f8-9d9edcd9015a.png)
 
-Jaapie de aap is onze oplosing voor een leuke interactie tussen de doelgroep en de Oba-Junior website. Er zijn 5 belangrijke UX principes om mee te nemen in ontwerpen voor kinderen.
+Jaapie de aap is onze oplossing voor een leuke interactie tussen de doelgroep en de Oba-Junior website. Er zijn 5 belangrijke UX principes om mee te nemen in ontwerpen voor kinderen.
 
 - Design voor je target leeftijds-groep
 - Denk goed na over je kleurenpallete en lettertype
@@ -64,17 +64,17 @@ Jaapie de aap is onze oplosing voor een leuke interactie tussen de doelgroep en 
 - Biedt constante feedback en beloningen aan
 - Maak het zo instinctief mogelijk
 
-Door deze 5 principes in ons design mee te nemen hebben wij Jaapie de aap gemaakt. Uit ons vooronderzoek kwam naar voren dat de aap een van de meest favoriete dieren van kinderen is. Hieruit is Jaapie de aap ontstaan. Kinderen Kunnen door middel van een nagabootste chatbot met Jaapie een boek vinden. 
+Door deze 5 principes in ons design mee te nemen hebben wij Jaapie de aap gemaakt. Uit ons vooronderzoek kwam naar voren dat de aap een van de meest favoriete dieren van kinderen is. Hieruit is Jaapie de aap ontstaan. Kinderen Kunnen door middel van een nagebootste chatbot met Jaapie een boek vinden. 
 
-Jaapie praat tegen je en vraagt naar welke onderwerpen je op zoek bent. Na een paar vragen wordt er een resultaten scherm getoond waarbij de kinderen door hun gefilterde lijst kunnen gaan. De kinderen worden op deze manier op een speelse wijze door een filter proces heen geholpen. Het
+Jaapie praat tegen je en vraagt naar welke onderwerpen je op zoek bent. Na een paar vragen wordt er een resultaten scherm getoond waarbij de kinderen door hun gefilterde lijst kunnen gaan. De kinderen worden op deze manier op een speelse wijze door een filter proces heen geholpen.
 
-![Jaapie toont boeken resultaten](https://user-images.githubusercontent.com/15678757/174796753-f36d0a73-4e36-4382-81b5-e3acd5d58908.jpeg)
+<img width="100%" alt="Schermafbeelding 2022-06-22 om 21 31 12" src="https://user-images.githubusercontent.com/66092262/175120822-194951e3-6362-4b3e-bb0b-c4e3c3912e08.png">
 
 # Uitleg van de code
 In ons project hebben we gebruik gemaakt van zowel server-side als client-side JavaScript. We hebben in eerste instantie geprobeerd om de belangrijke dingen server-side te renderen en de extra functionaliteiten client-side te renderen. Maar gezien de chatbot een overlay page is moeten bepaalde core-functionaliteiten met client-side JavaScript.
 
-Hieronder is een overzicht te zien van alle client-side JavaScript bestanden. </br>
-<img width="706" alt="Schermafbeelding 2022-06-22 om 18 44 58" src="https://user-images.githubusercontent.com/66092262/175092349-4107e56e-2928-4dcd-8640-d290c250ab2d.png">
+Hieronder is een overzicht te zien van alle client-side JavaScript bestanden. </br> </br>
+<img width="100%" alt="Schermafbeelding 2022-06-22 om 18 44 58" src="https://user-images.githubusercontent.com/66092262/175092349-4107e56e-2928-4dcd-8640-d290c250ab2d.png">
 
 Voor het overzicht geldt dat de pijltjes import en exports van functies moeten voorstellen. Het pijltje komt van een blok waar de functie uit wordt geëxporteerd en de functie die te zien is wordt geëxporteerd. Het blokje waar het pijltje aankomt is het blokje waar de functie wordt geïmporteerd. 
 
