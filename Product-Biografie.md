@@ -208,6 +208,13 @@ De dinsdag hebben wij met Joost in detail besproken hoe wij vieren (beide teams)
 
 Terug naar de tekentafel maar weer.
 
+Om ons process goed bij te houden en verschillende taken te registreren hebben wij het project bord van github gebruikt. In github kan je `issues` aanmaken. De issues kan je beschouwen als extra features doe wij nog aan het project kunnen toevoegen. Deze issues kunnen wij dan toevoegen aan het project bord in github.
+![Issues](https://user-images.githubusercontent.com/15678757/174993798-ae6f807b-b28a-486f-8e8f-8acc59f75ec0.png)
+![Project bord](https://user-images.githubusercontent.com/15678757/174993649-f9f8f3b2-c354-4e44-a1dd-d3ab3acabe4a.png)
+
+
+ 
+
 ## Design
 ### Schets 4
 ![Schets 4](https://user-images.githubusercontent.com/15678757/172720572-ebcd621b-810b-4e83-b739-0f9cc0b311a7.png)
