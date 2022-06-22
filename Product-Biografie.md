@@ -362,5 +362,8 @@ Deze week had ik mijn design review met Vasilis. Ik heb aan hem het prototype la
 # Week 5
 De laatste week is aangebroken en het zijn de laatste puntjes op de i. De chatbot is bijna zo goed als af alleen hij moet nog een beetje getweakt worden. Tevens gaan Jody en ik onze code refactoren zodat deze korter wordt en beter leesbaarder. Ook gaan we de flow van de chatbot beter maken en uitgebreider. Dit willen we af hebben voor de woensdag middag omdat we donderdag al moeten presenteren voor de opdrachtgever. We moetn ook onze app online zetten maar ik voorzie heen geen problemen mee.
 
-## presenteren aan de opdrachtgever
+## voor de laatste keer langs bij de opdrachtgever
+De woensdag is de laatste keer voor een feedback moment met de opdrachtgever. Jody en ik hebben ons prototype laten zien aan de opdrachtgever en was hier enorm tevreden over. Hij gaf ons nog een feedback puntje. Namelijk dat als de gebruiker door het onboarding process van de chatbot heen is dat hij deze niet nog een keer hoeft te doen. Dit nemen wij mee in het prototype en gaan kijken of wij dit nog in de korte tijd kunnen realiseren. Anders komt het op de stapel van `Is nice to have`.
 
+## Presentatie aan de opdrachtgevers
+Het is donderdag, tevens de presentatie dag. Jody en ik hebben ons prototype aan de opdrachtgevers en development team van de ObA.
